@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#11131b" />
+  <title>ASHEN OATH — Master Protocol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Ashen Oath home"><span class="brand-mark">✦</span><span>ASHEN <b>OATH</b></span></a>
+      <div class="top-context"><span class="live-dot"></span><span id="header-location">SANCTUARY // THE LANTERN HALL</span></div>
+      <div class="top-resources"><span class="resource"><i>✧</i><b id="shards">248</b></span><span class="resource"><i>◈</i><b id="embers">1,240</b></span><span class="master-chip"><span class="master-avatar">M</span> MASTER <b>01</b></span></div>
+    </header>
+    <aside class="rail">
+      <button class="rail-button active" data-view="lobby" title="Sanctuary"><span>⌂</span><small>HOME</small></button>
+      <button class="rail-button" data-view="roster" title="Heroes"><span>♙</span><small>ROSTER</small><em id="roster-count">08</em></button>
+      <button class="rail-button" data-view="tower" title="Tower"><span>♜</span><small>TOWER</small></button>
+      <div class="rail-spacer"></div><button class="rail-button" id="sound-toggle" title="Toggle sound"><span>♫</span><small>SOUND</small></button>
+      <div class="rail-bottom">v0.1<br>PROTOTYPE</div>
+    </aside>
+    <main id="main-content"></main>
+    <div id="modal-root"></div>
+    <div id="toast" role="status"></div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b13"><title>HERO ARCADE — The Tower awaits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="overview"><span class="brand-mark">✦</span><span>HERO <b>ARCADE</b><small>THE MASTER'S ARCHIVE</small></span></a>
+    <div class="side-label">COMMAND</div>
+    <nav class="nav-list">
+      <button class="nav-item active" data-page="overview"><span>⌂</span> Command deck</button>
+      <button class="nav-item" data-page="tower"><span>♜</span> The tower <em id="towerNav">01</em></button>
+      <button class="nav-item" data-page="heroes"><span>♙</span> Hero roster</button>
+      <button class="nav-item" data-page="formation"><span>◇</span> Formation</button>
+      <button class="nav-item" data-page="summon"><span>✧</span> Invocation</button>
+    </nav>
+    <div class="side-label second-label">MASTER'S KEEP</div>
+    <nav class="nav-list">
+      <button class="nav-item" data-page="equipment"><span>⚒</span> Armory</button>
+      <button class="nav-item" data-page="keep"><span>⌂</span> Headquarters</button>
+      <button class="nav-item" data-page="missions"><span>◈</span> Contracts <i class="notice-dot"></i></button>
+    </nav>
+    <div class="sidebar-spacer"></div>
+    <div class="sidebar-quote"><span class="quote-glyph">“</span><p>The Tower does not remember the brave. It remembers the ones who came prepared.</p><small>— ARCHIVE FRAGMENT 01</small></div>
+    <button class="profile-mini" data-page="overview"><span class="master-avatar">M</span><span><b>Master</b><small>WAYFINDER · LV. <i id="masterLevel">1</i></small></span><span class="online-dot"></span></button>
+  </aside>
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="breadcrumbs"><span>ARCHIVE</span><b>/</b><strong id="pageCrumb">COMMAND DECK</strong></div>
+      <div class="top-actions"><div class="resource"><span class="resource-icon gold">◈</span><span id="goldCount">1,250</span><button class="plus-btn" data-page="missions">+</button></div><div class="resource"><span class="resource-icon gem">✧</span><span id="gemCount">120</span><button class="plus-btn" data-page="summon">+</button></div><button class="top-avatar" title="Master profile">M</button></div>
+    </header>
+    <div class="content" id="content"></div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal" id="modal"></section></div>
+<script src="app.js"></script>
+</body>
+</html>
